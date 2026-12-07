@@ -3,7 +3,7 @@
 [![Twitter Follow](https://img.shields.io/twitter/follow/ExeLuke666?label=Follow)](https://twitter.com/intent/follow?screen_name=Perez100Rblx)
 [![GitHub followers](https://img.shields.io/github/followers/ExeLuke666?label=Follow&style=social)](https://github.com/ExeLuke666)
 [![Discord](https://img.shields.io/badge/Join_Discord-5865F2.svg?&style=flat-square&logo=discord&logoColor=white)](https://discord.gg/zJg73wwPdQ)
-[![Website](https://img.shields.io/badge/Website-46a2f1.svg?&style=flat-square&logo=google-chrome&logoColor=white)](https://lukedevelopment.xyz)
+[![Website](https://img.shields.io/badge/Website-46a2f1.svg?&style=flat-square&logo=google-chrome&logoColor=white)](https://lukedevelopment.com)
 ![](https://komarev.com/ghpvc/?username=ExeLuke666&label=Views)
 
 <br>
@@ -17,13 +17,13 @@
 
 *Luke Development is all about pushing innovation, supporting devs, and creating tools and services that actually help people.*
 
-*Business & Store Contact: me@lukedevelopment.xyz*
+*Business & Store Contact: me@lukedevelopment.com*
 <br />
 <a href="https://discord.gg/zJg73wwPdQ" target="_blank">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.lukedevelopment.xyz/discord/invite/wyxmKPyWGG">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.lukedevelopment.xyz/discord/invite/wyxmKPyWGG/light">
-    <img alt="Discord Invite" src="https://api.lukedevelopment.xyz/discord/invite/wyxmKPyWGG">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.lukedevelopment.com/discord/invite/wyxmKPyWGG">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.lukedevelopment.com/discord/invite/wyxmKPyWGG/light">
+    <img alt="Discord Invite" src="https://api.lukedevelopment.com/discord/invite/wyxmKPyWGG">
   </picture>
 </a>
 
@@ -45,6 +45,6 @@
 ![](https://img.shields.io/badge/Shell-Bash-informational?style=flat&logo=gnu-bash&logoColor=white&color=6aa6f8)
 
 <!--END_SECTION:waka-->
-[Website]: https://lukedevelopment.xyz
+[Website]: https://lukedevelopment.com
 [Twitter]: https://twitter.com/Perez100Rblx
 [Discord]: https://discord.gg/wyxmKPyWGG
