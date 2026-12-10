@@ -21,9 +21,9 @@
 <br />
 <a href="https://discord.gg/zJg73wwPdQ" target="_blank">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.lukedevelopment.com/discord/invite/wyxmKPyWGG">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.lukedevelopment.com/discord/invite/wyxmKPyWGG/light">
-    <img alt="Discord Invite" src="https://api.lukedevelopment.com/discord/invite/wyxmKPyWGG">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.weblutions.com/discord/invite/WtCcQu6m3K">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.weblutions.com/discord/invite/WtCcQu6m3K/light">
+    <img alt="Discord Invite" src="https://api.weblutions.com/discord/invite/WtCcQu6m3K">
   </picture>
 </a>
 
