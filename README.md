@@ -1,49 +1,78 @@
-### 📠 [LUKE DEVELOPMENT][Website] 📠
+# 👋 Hey, I'm Luke!
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/ExeLuke666?label=Follow)](https://twitter.com/intent/follow?screen_name=Perez100Rblx)
-[![GitHub followers](https://img.shields.io/github/followers/ExeLuke666?label=Follow&style=social)](https://github.com/ExeLuke666)
-[![Discord](https://img.shields.io/badge/Join_Discord-5865F2.svg?&style=flat-square&logo=discord&logoColor=white)](https://discord.gg/zJg73wwPdQ)
-[![Website](https://img.shields.io/badge/Website-46a2f1.svg?&style=flat-square&logo=google-chrome&logoColor=white)](https://lukedevelopment.com)
-![](https://komarev.com/ghpvc/?username=ExeLuke666&label=Views)
+### Founder of [Luke Development](https://lukedevelopment.com) · Full Stack Developer · Infrastructure & Backend Development
 
-<br>
+[![Website](https://img.shields.io/badge/Luke_Development-Visit_Website-3967df?style=for-the-badge&logo=google-chrome&logoColor=white)](https://lukedevelopment.com)
+[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/zJg73wwPdQ)
+[![GitHub](https://img.shields.io/badge/GitHub-ExeLuke666-181717?style=for-the-badge&logo=github)](https://github.com/ExeLuke666)
 
-![status](https://api.statusbadges.me/badge/status/1507833606343753848?simple=true)
-![vscode](https://api.statusbadges.me/badge/vscode/1507833606343753848)
-![playing](https://api.statusbadges.me/badge/playing/1507833606343753848)
+---
 
-*Hey, I'm Luke — the creator of Luke Development, a US-based Full Stack Developer with a passion for open source, Discord bots, automation tools, and scalable backend infrastructure. I've been building since I was young and turned my passion into a full platform, community, and store.*
+I'm Luke, a US-based full stack developer and the founder of **Luke Development**. I've been passionate about development from a young age, building projects, experimenting with new technologies, and turning ideas into real-world applications.
 
-*Luke Development is all about pushing innovation, supporting devs, and creating tools and services that actually help people.*
+Over time, that passion has grown into an independent development platform, complete with its own infrastructure, products, services, and community.
 
-*Business & Store Contact: me@lukedevelopment.com*
-<br />
-<a href="https://discord.gg/WtCcQu6m3K" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.weblutions.com/discord/invite/WtCcQu6m3K">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.weblutions.com/discord/invite/WtCcQu6m3K/light">
-    <img alt="Discord Invite" src="https://api.weblutions.com/discord/invite/WtCcQu6m3K">
-  </picture>
-</a>
+### 🚀 What I Do
 
-<br />
+- **Full Stack Development** — Building modern websites, applications, and web-based platforms.
+- **Backend Engineering** — Developing APIs, authentication systems, databases, and scalable backend services.
+- **Infrastructure & Hosting** — Managing server infrastructure, deployments, networking, and cloud-based services.
+- **Discord Development** — Creating bots, integrations, automation, and community-focused tools.
+- **Open Source** — Building and maintaining projects that developers can use, learn from, and contribute to.
 
-## 🔧 Technologies & Tools
+### 🏢 Luke Development
 
-![](https://img.shields.io/badge/OS-Ubuntu-informational?style=flat&logo=ubuntu&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Editor-VS_Code-informational?style=flat&logo=visual-studio-code&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-Node.js-informational?style=flat&logo=node.js&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-Lua-informational?style=flat&logo=lua&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-PHP-informational?style=flat&logo=php&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-HTML5-informational?style=flat&logo=html5&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Code-CSS3-informational?style=flat&logo=css3&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Database-MySQL-informational?style=flat&logo=mysql&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Tools-NPM-informational?style=flat&logo=npm&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Tools-GitHub-informational?style=flat&logo=github&logoColor=white&color=6aa6f8)
-![](https://img.shields.io/badge/Shell-Bash-informational?style=flat&logo=gnu-bash&logoColor=white&color=6aa6f8)
+[Luke Development](https://lukedevelopment.com) is an independent development platform focused on creating useful software, delivering reliable services, and supporting the developer community.
 
-<!--END_SECTION:waka-->
-[Website]: https://lukedevelopment.com
-[Twitter]: https://twitter.com/Perez100Rblx
-[Discord]: https://discord.gg/wyxmKPyWGG
+Our goal is simple: build practical technology, push innovation forward, and provide tools that make development easier.
+
+**Explore the platform:** [lukedevelopment.com](https://lukedevelopment.com)
+
+### 🛠️ Technologies & Tools
+
+**Languages & Web Development**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-3967df?style=flat-square&logo=javascript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-3967df?style=flat-square&logo=node.js&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-3967df?style=flat-square&logo=php&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-3967df?style=flat-square&logo=lua&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-3967df?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-3967df?style=flat-square&logo=css3&logoColor=white)
+
+**Databases & Infrastructure**
+
+![MySQL](https://img.shields.io/badge/MySQL-3967df?style=flat-square&logo=mysql&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-3967df?style=flat-square&logo=ubuntu&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-3967df?style=flat-square&logo=gnubash&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-3967df?style=flat-square&logo=github&logoColor=white)
+![NPM](https://img.shields.io/badge/NPM-3967df?style=flat-square&logo=npm&logoColor=white)
+
+**Development Environment**
+
+![VS Code](https://img.shields.io/badge/Visual_Studio_Code-3967df?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+### 📊 GitHub Activity
+
+[![GitHub Followers](https://img.shields.io/github/followers/ExeLuke666?label=Followers&style=flat-square&color=3967df)](https://github.com/ExeLuke666)
+![Profile Views](https://komarev.com/ghpvc/?username=ExeLuke666&label=Profile%20Views&color=3967df&style=flat-square)
+
+### 💬 Currently Online
+
+![Discord Status](https://api.statusbadges.me/badge/status/1507833606343753848?simple=true)
+![VS Code](https://api.statusbadges.me/badge/vscode/1507833606343753848)
+![Currently Playing](https://api.statusbadges.me/badge/playing/1507833606343753848)
+
+### 📬 Get in Touch
+
+Interested in working together, have a question, or want to connect?
+
+- **Business & Store Inquiries:** [me@lukedevelopment.com](mailto:me@lukedevelopment.com)
+- **Website:** [lukedevelopment.com](https://lukedevelopment.com)
+- **Discord:** [Join the community](https://discord.gg/zJg73wwPdQ)
+- **GitHub:** [@ExeLuke666](https://github.com/ExeLuke666)
+
+---
+
+<p align="center">
+  <sub>Building things, solving problems, and pushing development forward.</sub>
+</p>
