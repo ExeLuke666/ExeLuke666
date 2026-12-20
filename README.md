@@ -72,9 +72,3 @@ Interested in working together, have a question, or want to connect?
 - **Website:** [lukedevelopment.com](https://lukedevelopment.com)
 - **Discord:** [Join the community](https://discord.gg/zJg73wwPdQ)
 - **GitHub:** [@ExeLuke666](https://github.com/ExeLuke666)
-
----
-
-<p align="center">
-  <sub>Building things, solving problems, and pushing development forward.</sub>
-</p>
