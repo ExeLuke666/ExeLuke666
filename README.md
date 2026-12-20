@@ -8,9 +8,11 @@
 
 ---
 
-I'm Luke, a US-based full stack developer and the founder of **Luke Development**. I've been passionate about development from a young age, building projects, experimenting with new technologies, and turning ideas into real-world applications.
+I'm Luke, a US-based full stack developer and the founder of **Luke Development**. I've been passionate about software development from a young age, building projects, experimenting with technologies, and turning ideas into practical solutions.
 
-Over time, that passion has grown into an independent development platform, complete with its own infrastructure, products, services, and community.
+My work primarily focuses on developing software, commercial products, web platforms, and backend infrastructure. While much of my own development remains private, I also enjoy contributing improvements and fixes to existing open-source projects and maintaining community-driven forks.
+
+Through Luke Development, I've grown that passion into an independent development platform with its own infrastructure, products, services, and community.
 
 ### 🚀 What I Do
 
@@ -18,13 +20,13 @@ Over time, that passion has grown into an independent development platform, comp
 - **Backend Engineering** — Developing APIs, authentication systems, databases, and scalable backend services.
 - **Infrastructure & Hosting** — Managing server infrastructure, deployments, networking, and cloud-based services.
 - **Discord Development** — Creating bots, integrations, automation, and community-focused tools.
-- **Open Source** — Building and maintaining projects that developers can use, learn from, and contribute to.
+- **Open Source Contributions** — I enjoy taking existing projects and helping make them better for everyone who uses them.
 
 ### 🏢 Luke Development
 
 [Luke Development](https://lukedevelopment.com) is an independent development platform focused on creating useful software, delivering reliable services, and supporting the developer community.
 
-Our goal is simple: build practical technology, push innovation forward, and provide tools that make development easier.
+My goal is simple: build practical software, push innovation forward, and provide tools that make development life easier for the community.
 
 **Explore the platform:** [lukedevelopment.com](https://lukedevelopment.com)
 
